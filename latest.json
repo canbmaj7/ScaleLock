@@ -1,7 +1,7 @@
 {
-  "version": "0.3.0",
-  "page": "https://github.com/canbmaj7/ScaleLock/releases/tag/v0.3.0",
-  "macPkg": "https://github.com/canbmaj7/ScaleLock/releases/download/v0.3.0/ScaleLock-macos.pkg",
-  "winExe": "https://github.com/canbmaj7/ScaleLock/releases/download/v0.3.0/ScaleLock-windows.exe",
-  "linuxZip": "https://github.com/canbmaj7/ScaleLock/releases/download/v0.3.0/ScaleLock-linux.zip"
+  "version": "0.4.0",
+  "page": "https://github.com/canbmaj7/ScaleLock/releases/tag/v0.4.0",
+  "macPkg": "https://github.com/canbmaj7/ScaleLock/releases/download/v0.4.0/ScaleLock-macos.pkg",
+  "winExe": "https://github.com/canbmaj7/ScaleLock/releases/download/v0.4.0/ScaleLock-windows.exe",
+  "linuxZip": "https://github.com/canbmaj7/ScaleLock/releases/download/v0.4.0/ScaleLock-linux.zip"
 }
