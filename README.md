@@ -31,19 +31,22 @@ Kurulumla iki şey gelir: DAW'da kullanılan **plugin** ve DAW'sız açılan **S
 1. `ScaleX-macos.pkg` dosyasına çift tıkla.
 2. "Doğrulanamayan geliştirici" uyarısı çıkarsa: **Sistem Ayarları → Gizlilik ve Güvenlik → Yine de Aç**, sonra dosyayı tekrar aç.
 3. Devam → Yükle (Mac şifren istenir).
-4. Plugin AU ve VST3 olarak kurulur. Uygulama: **Uygulamalar → ScaleX**.
+4. Plugin AU ve VST3 olarak kurulur (VST3: `/Library/Audio/Plug-Ins/VST3/Sarix Studio`). Uygulama: **Uygulamalar → Sarix Studio → ScaleX**.
 
 ## Windows
 
 1. `ScaleX-windows.exe` dosyasına çift tıkla.
 2. "Windows bilgisayarınızı korudu" uyarısı çıkarsa: **Ek bilgi → Yine de çalıştır**.
-3. Kur. Plugin `C:\Program Files\Common Files\VST3` klasörüne gider.
+3. Kur. Plugin `C:\Program Files\Common Files\VST3\Sarix Studio` klasörüne gider. Uygulama: **Başlat menüsü → Sarix Studio → ScaleX**.
 
 ## Linux
 
-Zip'i aç, klasörde `./install.sh` çalıştır. VST3 `~/.vst3`, LV2 `~/.lv2` içine kurulur (sudo gerekmez).
+Zip'i aç, klasörde `./install.sh` çalıştır. VST3 `~/.vst3/Sarix Studio`, LV2 `~/.lv2` içine kurulur (sudo gerekmez).
 
 ## DAW'da açma
+
+Bütün Sarix uygulamaları bilgisayarında ve DAW'ın plugin listesinde **Sarix Studio** adı altında toplanır.
+
 
 Plugin listesini yeniden tara. FL Studio: **Options → Manage plugins → Find plugins**. Logic: açılışta kendisi tarar. Reaper: **Preferences → Plug-ins → VST → Re-scan**. ScaleX, *Sarix Studio* altında **enstrüman** olarak görünür. Yeni bir enstrüman kanalına ekle, MIDI klavyenle çal. ScaleX'in MIDI çıkışını başka bir enstrümana da gönderebilirsin.
 
